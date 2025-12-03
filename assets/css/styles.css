@@ -1,0 +1,322 @@
+body::-webkit-scrollbar {
+    display: none;
+}
+
+* {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    border: none;
+    font-family: 'Halvar Breitschrift';
+    font-style: normal;
+    font-weight: 400;
+}
+
+main {
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    top: 0vw;
+    left: 0vw;
+}
+
+main .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.51vw;
+    width: 27.344vw;
+    height: 26.302vw;
+    background-image: url(/assets/img/bg.png);
+    background-size: cover;
+}
+
+main .container .header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+main .container .header .header_title {
+    display: flex;
+    flex-direction: column;
+}
+
+main .container .header .header_title h1 {
+    color: #FFF;
+    text-shadow: 0 0 0.583vw rgba(255, 255, 255, 0.34);
+    font-family: SCHABO;
+    font-size: 1.667vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .header .header_title .header_subtitle {
+    display: flex;
+    margin-top: -0.938vw;
+}
+
+main .container .header .header_title .header_subtitle p {
+    color: #FFC24A;
+    text-shadow: 0 0 0.208vw rgba(255, 194, 74, 0.25);
+    font-family: "Mr Dafoe";
+    font-size: 0.833vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .header .btns {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 0.781vw;
+}
+
+main .container .header .btns .press-btn {
+    display: flex;
+    gap: 0.26vw;
+}
+
+main .container .header .btns .press-btn .btn-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5.208vw;
+    height: 1.615vw;
+    border-radius: 1.302vw;
+    background: #FFC24A;
+}
+
+main .container .header .btns .press-btn .btn-1 p {
+    color: #FFF;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .header .btns .press-btn .btn-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5.208vw;
+    height: 1.615vw;
+    border-radius: 1.302vw;
+    background: #FFC24A;
+}
+
+main .container .header .btns .press-btn .btn-2 p {
+    color: #FFF;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .header .btn-close {
+    display: flex;
+    height: 1.615vw;
+    justify-content: center;
+    align-items: center;
+}
+
+main .container .header .btn-close img {
+    pointer-events: none;
+    width: 1.563vw;
+}
+
+main .container .body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+main .container .body .body_content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.781vw;
+    width: 100%;
+    height: 100%;
+}
+
+main .container .body .body_content p {
+    background: #F0C85006;
+    color: #fff;
+    padding: 0.469vw;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    line-height: normal;
+}
+
+main .container .body .body_content .body_img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .container .body .body_content .body_img img {
+    pointer-events: none;
+    height: 8.854vw;
+    width: 24.323vw;
+}
+
+main .container .body .opts {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+main .container .body .opts ._opt-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.521vw;
+    width: 10.625vw;
+    height: 8.646vw;
+    background-image: url(/assets/img/opts-1.png);
+    background-size: cover;
+}
+
+main .container .body .opts ._opt-1 .__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.781vw;
+}
+
+main .container .body .opts ._opt-1 .__icon .icon-1 {
+    pointer-events: none;
+    width: 1.667vw;
+    height: 1.667vw;
+}
+
+main .container .body .opts ._opt-1 .__icon .arrow {
+    pointer-events: none;
+    width: 0.521vw;
+    height: 0.469vw;
+}
+
+main .container .body .opts ._opt-1 .__text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 8.229vw;
+}
+
+main .container .body .opts ._opt-1 .__text p {
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .body .opts ._opt-1 .__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5.208vw;
+    height: 1.615vw;
+    border-radius: 1.302vw;
+    background: #FFC24A;
+}
+
+main .container .body .opts ._opt-1 .__btn p {
+    color: #FFF;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .body .opts ._opt-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.521vw;
+    width: 10.625vw;
+    height: 8.646vw;
+    background-image: url(/assets/img/opts-2.png);
+    background-size: cover;
+}
+
+main .container .body .opts ._opt-2 .__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.781vw;
+}
+
+main .container .body .opts ._opt-2 .__icon .icon-1 {
+    pointer-events: none;
+    width: 1.667vw;
+    height: 1.667vw;
+}
+
+main .container .body .opts ._opt-2 .__icon .arrow {
+    pointer-events: none;
+    width: 0.521vw;
+    height: 0.469vw;
+}
+
+main .container .body .opts ._opt-2 .__text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 8.229vw;
+}
+
+main .container .body .opts ._opt-2 .__text p {
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main .container .body .opts ._opt-2 .__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5.208vw;
+    height: 1.615vw;
+    border-radius: 1.302vw;
+    background: #FFC24A;
+}
+
+main .container .body .opts ._opt-2 .__btn p {
+    color: #FFF;
+    font-family: Gilroy;
+    font-size: 0.521vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
